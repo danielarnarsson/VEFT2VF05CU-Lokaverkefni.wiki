@@ -1,3 +1,5 @@
+# LOKASKÝRSLA
+
 a) Daníel Arnarsson
 
 b)https://veft2-daniel-lokaverkefni.herokuapp.com/
