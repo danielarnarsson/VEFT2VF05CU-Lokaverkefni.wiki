@@ -10,4 +10,4 @@ d) youtube.com/
 
 f)
 
-g) Gefa því betra útlit, búa til dynamic route fyrir categories og gera allt meira automatískt, gera það þannig að þú þarft að gera account til að pósta hlutum, og gera það mögulegt að eyða því sem þú póstar á vefsíðunni.
+g) Gefa því betra útlit, búa til dynamic route fyrir categories og gera allt meira automatískt, gera það þannig að þú þarft að gera account til að pósta hlutum, og gera það mögulegt að eyða því sem þú póstar á vefsíðunni sjálfri.
