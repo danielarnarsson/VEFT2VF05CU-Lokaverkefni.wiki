@@ -6,7 +6,7 @@ b)https://veft2-daniel-lokaverkefni.herokuapp.com/
 
 c) Vefsíða þar sem þú getur postað vörum sem þú vilt selja.
 
-d) youtube.com/
+d)https://www.youtube.com/watch?v=KetHkytqSQQ&feature=youtu.be
 
 f)
 
