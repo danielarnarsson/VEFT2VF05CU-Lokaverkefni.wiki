@@ -7,7 +7,8 @@ b)https://veft2-daniel-lokaverkefni.herokuapp.com/
 c) Vefsíða þar sem þú getur postað vörum sem þú vilt selja.
 
 d)https://www.youtube.com/watch?v=KetHkytqSQQ&feature=youtu.be
-  **ATH:** síðan gerð vídeósins hef ég bætt við betra error handling, gert betri python kóða á templates skjölunum og lagaði
+  
+**ATH:** síðan gerð vídeósins hef ég bætt við betra error handling, gert betri python kóða á templates skjölunum og lagaði
        "No categories yet" textann sem virkaði ekki í vídeóinu.
 
 f)
