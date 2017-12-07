@@ -2,7 +2,8 @@
 
 a) Daníel Arnarsson
 
-b)https://veft2-daniel-lokaverkefni.herokuapp.com/
+b)Heroku: https://veft2-daniel-lokaverkefni.herokuapp.com/
+  Database: https://github.com/danielarnarsson/VEFT2VF05CU-Lokaverkefni/blob/master/products.sql
 
 c) Vefsíða þar sem þú getur postað vörum sem þú vilt selja.
 
